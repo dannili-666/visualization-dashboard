@@ -81,6 +81,6 @@ npm start
 
 ## 📌 Author
 
-- Computer Science student @ UMN  freshman
+- Computer Science student, freashman, visual intelligence lab @ UMN  
 - Interested in HCI, visualization, and interactive systems
 
