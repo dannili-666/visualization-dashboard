@@ -56,7 +56,15 @@ This dashboard introduces:
 To bridge the gap between complex machine learning systems and human understanding through intuitive design.
 
 ---
+## ▶️ How to Run
 
+1. Install dependencies:
+```bash
+npm install
+2.Start the project:
+npm start
+
+---
 ## 🚀 Future Work
 
 - Integrate real-time data updates  
