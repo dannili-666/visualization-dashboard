@@ -56,6 +56,19 @@ This dashboard introduces:
 To bridge the gap between complex machine learning systems and human understanding through intuitive design.
 
 ---
+## ▶️ How to Run
+
+Make sure you have Node.js installed.
+
+1. Install dependencies:
+```bash
+npm install
+```
+2.Start the project:
+```bash
+npm start
+```
+---
 
 ## 🚀 Future Work
 
@@ -71,15 +84,3 @@ To bridge the gap between complex machine learning systems and human understandi
 - Computer Science student @ UMN  freshman
 - Interested in HCI, visualization, and interactive systems
 
-## ▶️ How to Run
-
-Make sure you have Node.js installed.
-
-1. Install dependencies:
-```bash
-npm install
-```
-2.Start the project:
-```bash
-npm start
-```
